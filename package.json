@@ -1,0 +1,18 @@
+{
+  "name": "playwright_automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:hyundai:qc": "npx playwright test tests/hyundai.qc.spec.ts --project=chromium --reporter=line --workers=1 --timeout=90000",
+    "test:hyundai:qc:headed": "npx playwright test tests/hyundai.qc.spec.ts --project=chromium --headed --reporter=line --workers=1 --timeout=90000",
+    "test:hyundai:testmo": "npx playwright test tests/hyundai.testmo.spec.ts --project=chromium --reporter=line --workers=1 --timeout=90000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.0.13"
+  }
+}

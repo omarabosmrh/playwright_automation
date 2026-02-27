@@ -1,0 +1,25 @@
+{
+    "name": "hyundai-pom",
+    "version": "1.0.0",
+    "description": "Hyundai KSA Playwright automation — Page Object Model project",
+    "private": true,
+    "scripts": {
+        "test": "npx playwright test --project=chromium",
+        "test:headed": "npx playwright test --project=chromium --headed",
+        "test:auth": "npx playwright test tests/auth.spec.ts --project=chromium --reporter=line",
+        "test:homepage": "npx playwright test tests/homepage.spec.ts --project=chromium --reporter=line",
+        "test:configurator": "npx playwright test tests/configurator.spec.ts --project=chromium --reporter=line",
+        "test:payment": "npx playwright test tests/payment.spec.ts --project=chromium --reporter=line",
+        "test:e2e": "npx playwright test tests/e2e-smoke.spec.ts --project=chromium --reporter=line --workers=1",
+        "test:e2e:headed": "npx playwright test tests/e2e-smoke.spec.ts --project=chromium --headed --reporter=line --workers=1",
+        "report": "npx playwright show-report"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@playwright/test": "^1.54.1",
+        "@types/node": "^24.0.13",
+        "dotenv": "^16.4.5"
+    }
+}
